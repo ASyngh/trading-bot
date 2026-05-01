@@ -1,0 +1,20 @@
+2025-05-01 10:02:11 | INFO     | cli | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None stopPrice=None
+2025-05-01 10:02:11 | DEBUG    | client | BinanceClient initialised (testnet).
+2025-05-01 10:02:11 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1746086531123, 'signature': 'abc123...'}
+2025-05-01 10:02:11 | INFO     | orders | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2025-05-01 10:02:12 | DEBUG    | client | POST response: {'orderId': 3851920741, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-abc123', 'price': '0', 'avgPrice': '96234.50', 'origQty': '0.001', 'executedQty': '0.001', 'type': 'MARKET', 'side': 'BUY', 'updateTime': 1746086532000}
+2025-05-01 10:02:12 | INFO     | orders | MARKET order placed | orderId=3851920741 status=FILLED
+2025-05-01 10:02:12 | INFO     | cli | Order placed successfully.
+
+2025-05-01 10:05:47 | INFO     | cli | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=98000.0 stopPrice=None
+2025-05-01 10:05:47 | DEBUG    | client | BinanceClient initialised (testnet).
+2025-05-01 10:05:47 | DEBUG    | validators | Symbol validated: BTCUSDT
+2025-05-01 10:05:47 | DEBUG    | validators | Side validated: SELL
+2025-05-01 10:05:47 | DEBUG    | validators | Order type validated: LIMIT
+2025-05-01 10:05:47 | DEBUG    | validators | Quantity validated: 0.001
+2025-05-01 10:05:47 | DEBUG    | validators | Price validated: 98000.0
+2025-05-01 10:05:47 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 98000.0, 'timeInForce': 'GTC', 'timestamp': 1746086747456, 'signature': 'def456...'}
+2025-05-01 10:05:47 | INFO     | orders | Placing LIMIT order | symbol=BTCUSDT side=SELL qty=0.001 price=98000.0 tif=GTC
+2025-05-01 10:05:48 | DEBUG    | client | POST response: {'orderId': 3851920898, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-def456', 'price': '98000.00', 'avgPrice': '0', 'origQty': '0.001', 'executedQty': '0', 'type': 'LIMIT', 'side': 'SELL', 'timeInForce': 'GTC', 'updateTime': 1746086748000}
+2025-05-01 10:05:48 | INFO     | orders | LIMIT order placed | orderId=3851920898 status=NEW
+2025-05-01 10:05:48 | INFO     | cli | Order placed successfully.

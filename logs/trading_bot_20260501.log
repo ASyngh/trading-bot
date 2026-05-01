@@ -1,0 +1,34 @@
+2026-05-01 22:43:34 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-01 22:43:34 | DEBUG    | validators | Side validated: BUY
+2026-05-01 22:43:34 | DEBUG    | validators | Order type validated: MARKET
+2026-05-01 22:43:34 | DEBUG    | validators | Quantity validated: 0.001
+2026-05-01 22:43:34 | INFO     | cli | Order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-05-01 22:43:34 | INFO     | client | BinanceClient initialised (testnet).
+2026-05-01 22:43:34 | INFO     | orders | Placing MARKET order | symbol=BTCUSDT side=BUY qty=0.001
+2026-05-01 22:43:34 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1777655614124, 'signature': '0e9a951ff4f0a433173f338c5a60cae0cacd6bc82f7c2a9ac61f43a696b5976c'}
+2026-05-01 22:43:35 | DEBUG    | client | POST response: {'orderId': 13097120694, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'poJGs1JAC44VhZKzD82eLP', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777655615290}
+2026-05-01 22:43:35 | INFO     | orders | MARKET order placed | orderId=13097120694 status=NEW
+2026-05-01 22:43:35 | INFO     | cli | Order placed successfully.
+2026-05-01 22:43:45 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-01 22:43:45 | DEBUG    | validators | Side validated: SELL
+2026-05-01 22:43:45 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-01 22:43:45 | DEBUG    | validators | Quantity validated: 0.001
+2026-05-01 22:43:45 | DEBUG    | validators | Price validated: 70000.0
+2026-05-01 22:43:45 | INFO     | cli | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000.0
+2026-05-01 22:43:45 | INFO     | client | BinanceClient initialised (testnet).
+2026-05-01 22:43:45 | INFO     | orders | Placing LIMIT order | symbol=BTCUSDT side=SELL qty=0.001 price=70000.0 tif=GTC
+2026-05-01 22:43:45 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 70000.0, 'timeInForce': 'GTC', 'timestamp': 1777655625231, 'signature': '3c5c178b01d56699831d133d1bb0153f9321e0d62210ce1e46dce10bc13f98ec'}
+2026-05-01 22:43:45 | ERROR    | client | Binance API error -4024: Limit price can't be lower than 74336.70.
+2026-05-01 22:43:45 | ERROR    | cli | Order failed: Binance API error [-4024]: Limit price can't be lower than 74336.70.
+2026-05-01 22:44:10 | DEBUG    | validators | Symbol validated: BTCUSDT
+2026-05-01 22:44:10 | DEBUG    | validators | Side validated: SELL
+2026-05-01 22:44:10 | DEBUG    | validators | Order type validated: LIMIT
+2026-05-01 22:44:10 | DEBUG    | validators | Quantity validated: 0.001
+2026-05-01 22:44:10 | DEBUG    | validators | Price validated: 75000.0
+2026-05-01 22:44:10 | INFO     | cli | Order request | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=75000.0
+2026-05-01 22:44:10 | INFO     | client | BinanceClient initialised (testnet).
+2026-05-01 22:44:10 | INFO     | orders | Placing LIMIT order | symbol=BTCUSDT side=SELL qty=0.001 price=75000.0 tif=GTC
+2026-05-01 22:44:10 | DEBUG    | client | POST https://testnet.binancefuture.com/fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 75000.0, 'timeInForce': 'GTC', 'timestamp': 1777655650112, 'signature': '93c07d1b33f1ce2f62d703938732a6088c0fab3b94f102e968270c0f3caecfc5'}
+2026-05-01 22:44:12 | DEBUG    | client | POST response: {'orderId': 13097122208, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'iiMeSwOZ2t0wj5KfKeIkpM', 'price': '75000.00', 'avgPrice': '0.00', 'origQty': '0.0010', 'executedQty': '0.0000', 'cumQty': '0.0000', 'cumQuote': '0.000000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1777655651804}
+2026-05-01 22:44:12 | INFO     | orders | LIMIT order placed | orderId=13097122208 status=NEW
+2026-05-01 22:44:12 | INFO     | cli | Order placed successfully.
